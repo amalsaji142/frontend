@@ -1,0 +1,53 @@
+.app {
+  min-height: 100vh;
+  background: white;
+  color: black;
+  text-align: center;
+}
+
+.app.dark {
+  background: #111827;
+  color: white;
+}
+
+.hero {
+  padding: 80px 16px;
+}
+
+.hero-title {
+  font-size: 48px;
+  font-weight: bold;
+  color: #16a34a; /* green */
+}
+
+.hero-subtitle {
+  margin-top: 16px;
+  font-size: 20px;
+}
+
+.hero-buttons {
+  margin-top: 24px;
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+.hero-buttons a {
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.hero-buttons .primary {
+  background: #16a34a;
+  color: white;
+}
+.hero-buttons .primary:hover {
+  background: #15803d;
+}
+.hero-buttons .secondary {
+  border: 2px solid #16a34a;
+  color: #16a34a;
+}
+.hero-buttons .secondary:hover {
+  background: #f0fdf4;
+}

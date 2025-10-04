@@ -1,0 +1,30 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background-color: #f3f4f6; /* light gray */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.navbar.dark {
+  background-color: #111827; /* dark gray */
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+  font-weight: 500;
+}
+
+.toggle-btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  background-color: #d1d5db;
+}
+
+.toggle-btn.dark {
+  background-color: #374151;
+  color: white;
+}
